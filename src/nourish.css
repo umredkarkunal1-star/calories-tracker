@@ -1592,24 +1592,22 @@ body {
 
 @media (max-width: 700px) {
   #app-shell.app-shell {
+    position: relative;
     display: block;
     min-height: 100vh;
   }
 
   #app-shell .sidebar {
-    position: fixed;
-    inset: auto 0 0;
-    z-index: 50;
+    position: static;
     width: auto;
     height: auto;
     min-height: 0;
     display: block;
-    padding: 7px 6px calc(7px + env(safe-area-inset-bottom));
+    padding: 0;
     border: 0;
-    border-top: 1px solid var(--color-line);
-    background: rgba(255, 253, 247, .97);
-    box-shadow: 0 -7px 22px rgba(24, 59, 45, .06);
-    backdrop-filter: blur(12px);
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
   }
 
   #app-shell .sidebar > .brand,
