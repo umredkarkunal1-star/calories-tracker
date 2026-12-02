@@ -2500,7 +2500,7 @@ function printWeeklyReport() {
     showToast("Allow pop-ups to print your weekly report.", true);
     return;
   }
-  report.document.write(`<!doctype html><html><head><title>Calorise weekly report</title><style>body{font-family:Arial,sans-serif;color:#183b2d;padding:32px}h1{font-family:Georgia,serif}table{width:100%;border-collapse:collapse}th,td{padding:10px;border-bottom:1px solid #dedfd5;text-align:left}tfoot{font-weight:bold}@media print{button{display:none}}</style></head><body><h1>Calorise weekly report</h1><p>${escapeHtml(formatLocalLongDate(getLocalDateKey(new Date())))}</p><table><thead><tr><th>Date</th><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th><th>Scans</th></tr></thead><tbody>${rows}</tbody></table><button onclick="window.print()">Print report</button></body></html>`);
+  report.document.write(`<!doctype html><html><head><title>Calorise weekly report</title><style>body{font-family:"Inter",sans-serif;color:#183b2d;padding:32px}h1{font-family:"Inter",sans-serif}table{width:100%;border-collapse:collapse}th,td{padding:10px;border-bottom:1px solid #dedfd5;text-align:left}tfoot{font-weight:bold}@media print{button{display:none}}</style></head><body><h1>Calorise weekly report</h1><p>${escapeHtml(formatLocalLongDate(getLocalDateKey(new Date())))}</p><table><thead><tr><th>Date</th><th>Calories</th><th>Protein</th><th>Carbs</th><th>Fat</th><th>Scans</th></tr></thead><tbody>${rows}</tbody></table><button onclick="window.print()">Print report</button></body></html>`);
   report.document.close();
 }
 

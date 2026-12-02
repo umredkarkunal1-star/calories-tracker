@@ -22,7 +22,7 @@
   --carbs: #a3542f;
   --fat: #85652f;
   --nav-width: 248px;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -81,7 +81,7 @@ textarea:focus-visible,
   gap: 9px;
   width: fit-content;
   color: var(--ink);
-  font: 600 21px/1 "DM Sans", sans-serif;
+  font: 600 21px/1 "Inter", sans-serif;
   letter-spacing: -.7px;
   text-decoration: none;
 }
@@ -91,7 +91,7 @@ textarea:focus-visible,
 .brand-mark svg { width: 30px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .brand-name {
   color: var(--ink);
-  font-family: "DM Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 16px;
   font-weight: 800;
   letter-spacing: .01em;
@@ -116,7 +116,7 @@ textarea:focus-visible,
   max-width: 520px;
   margin: 0;
   color: var(--ink);
-  font: 500 clamp(38px, 4vw, 54px)/1.12 "Lora", Georgia, serif;
+  font: 500 clamp(38px, 4vw, 54px)/1.12 "Inter", sans-serif;
   letter-spacing: -.04em;
 }
 .auth-card h1 em { color: var(--green); font-weight: 400; }
@@ -285,7 +285,7 @@ textarea:focus-visible,
 .today-label { color: var(--muted); font-size: 13px; }
 .view-section { max-width: 1240px; margin: 0 auto; padding-bottom: 12px; animation: view-in .22s ease both; }
 .welcome-row { min-height: 128px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 0 23px; }
-.welcome-row h1 { margin: 0; color: var(--ink); font: 500 clamp(28px, 3vw, 36px)/1.2 "Lora", Georgia, serif; letter-spacing: -.035em; }
+.welcome-row h1 { margin: 0; color: var(--ink); font: 500 clamp(28px, 3vw, 36px)/1.2 "Inter", sans-serif; letter-spacing: -.035em; }
 .welcome-subtitle { max-width: 680px; margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
 .welcome-row > .button { flex: 0 0 auto; }
 .panel {
@@ -300,7 +300,7 @@ textarea:focus-visible,
 .account-logout-panel h2 {
   margin: 0;
   color: var(--ink);
-  font: 600 19px/1.3 "DM Sans", sans-serif;
+  font: 600 19px/1.3 "Inter", sans-serif;
   letter-spacing: -.015em;
 }
 .panel-heading .eyebrow,
@@ -344,8 +344,8 @@ textarea:focus-visible,
 }
 .stat-card:first-child { border-top: 1px solid var(--border); }
 .stat-label { margin: 0; color: var(--muted); font-size: 13px; }
-.stat-value { display: flex; align-items: baseline; gap: 5px; color: var(--ink); font: 600 25px/1.15 "DM Sans", sans-serif; letter-spacing: -.04em; }
-.stat-value small { color: var(--muted); font: 400 12px "DM Sans", sans-serif; letter-spacing: 0; }
+.stat-value { display: flex; align-items: baseline; gap: 5px; color: var(--ink); font: 600 25px/1.15 "Inter", sans-serif; letter-spacing: -.04em; }
+.stat-value small { color: var(--muted); font: 400 12px "Inter", sans-serif; letter-spacing: 0; }
 .stat-foot { grid-column: 1 / -1; margin: 5px 0 0; color: var(--muted); font-size: 12px; line-height: 1.4; }
 .dashboard-goal-panel {
   min-height: 220px;
@@ -362,8 +362,8 @@ textarea:focus-visible,
 .dashboard-goal-panel .text-button { padding: 7px 11px; border: 1px solid #ffffff63; color: var(--goal-text); }
 .dashboard-goal-panel .text-button:hover { border-color: var(--goal-text); background: #ffffff12; text-decoration: none; }
 .target-heading { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
-.target-heading h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px; margin: 0; color: var(--ink); font: 600 28px/1.2 "DM Sans", sans-serif; letter-spacing: -.035em; }
-.target-heading h2 small { color: var(--muted); font: 400 13px "DM Sans", sans-serif; letter-spacing: 0; }
+.target-heading h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px; margin: 0; color: var(--ink); font: 600 28px/1.2 "Inter", sans-serif; letter-spacing: -.035em; }
+.target-heading h2 small { color: var(--muted); font: 400 13px "Inter", sans-serif; letter-spacing: 0; }
 .target-progress-track { height: 10px; overflow: hidden; margin: 23px 0 12px; border-radius: 2px; background: var(--surface-soft); }
 .target-progress-track > span { width: 0; height: 100%; display: block; border-radius: inherit; background: var(--green); transition: width .25s ease; }
 .dashboard-goal-panel .target-progress-track { background: var(--goal-track); }
@@ -431,7 +431,7 @@ textarea:focus-visible,
 .delete-scan:hover { border-color: #e6c9c4; background: #f8eeeb; color: var(--danger); }
 .empty-state { padding: 48px 16px; text-align: center; }
 .empty-state-art { width: 48px; height: 48px; display: grid; place-items: center; margin: 0 auto 15px; background: var(--green-soft); color: var(--green); }
-.empty-state h3 { margin: 0; color: var(--ink); font: 600 17px/1.35 "DM Sans", sans-serif; }
+.empty-state h3 { margin: 0; color: var(--ink); font: 600 17px/1.35 "Inter", sans-serif; }
 .empty-state p { max-width: 420px; margin: 8px auto 18px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .empty-state .button { min-height: 42px; }
 .app-footer { padding: 20px 0 5px; color: var(--muted); font-size: 12px; line-height: 1.6; text-align: center; }
@@ -462,7 +462,7 @@ textarea:focus-visible,
 .daily-stat-card { position: relative; min-height: 90px; display: grid; align-content: center; gap: 7px; padding: 12px 18px; border-right: 1px solid var(--border); background: var(--surface); }
 .daily-stat-card:first-child { border-left: 1px solid var(--border); }
 .daily-stat-label { color: var(--muted); font-size: 13px; }
-.daily-stat-card > strong { color: var(--ink); font: 600 20px/1.2 "DM Sans", sans-serif; }
+.daily-stat-card > strong { color: var(--ink); font: 600 20px/1.2 "Inter", sans-serif; }
 .daily-stat-dot { position: absolute; width: 7px; height: 7px; top: 16px; right: 16px; border-radius: 50%; }
 .protein-stat-dot { background: var(--protein); }
 .carbs-stat-dot { background: var(--carbs); }
@@ -484,7 +484,7 @@ textarea:focus-visible,
 .meal-group { padding-top: 19px; }
 .meal-group + .meal-group { margin-top: 6px; border-top: 1px solid var(--border); }
 .meal-group-heading { display: flex; align-items: center; gap: 10px; }
-.meal-group-heading h3 { margin: 0; color: var(--ink); font: 600 16px/1.35 "DM Sans", sans-serif; }
+.meal-group-heading h3 { margin: 0; color: var(--ink); font: 600 16px/1.35 "Inter", sans-serif; }
 .meal-group-count { min-width: 25px; margin-left: auto; padding: 3px 6px; background: var(--surface-soft); color: var(--muted); font-size: 12px; text-align: center; }
 .meal-entry-list { margin-top: 8px; }
 .food-entry { min-height: 79px; display: flex; align-items: center; gap: 13px; padding: 11px 0; border-top: 1px solid var(--border); }
@@ -503,7 +503,7 @@ textarea:focus-visible,
 .meal-empty { margin: 9px 0 13px; color: var(--muted); font-size: 13px; }
 .daily-empty { padding: 28px 12px 10px; text-align: center; }
 .daily-empty .empty-state-art { width: 44px; height: 44px; }
-.daily-empty h3 { margin: 0; color: var(--ink); font: 600 16px/1.35 "DM Sans", sans-serif; }
+.daily-empty h3 { margin: 0; color: var(--ink); font: 600 16px/1.35 "Inter", sans-serif; }
 .daily-empty p { margin: 7px 0 15px; color: var(--muted); font-size: 13px; line-height: 1.5; }
 
 .nutritionist-welcome { padding-bottom: 18px; }
@@ -531,7 +531,7 @@ textarea:focus-visible,
 .nutritionist-summary-panel { padding: 22px; }
 .assistant-date { margin: 8px 0 15px; color: var(--muted); font-size: 13px; }
 .assistant-calorie-summary { display: grid; gap: 10px; padding: 15px; background: var(--surface-soft); color: var(--muted); font-size: 13px; }
-.assistant-calorie-summary > strong { color: var(--ink); font: 600 26px/1.2 "DM Sans", sans-serif; }
+.assistant-calorie-summary > strong { color: var(--ink); font: 600 26px/1.2 "Inter", sans-serif; }
 .assistant-calorie-summary > div { display: flex; justify-content: space-between; gap: 8px; padding-top: 9px; border-top: 1px solid var(--border); }
 .assistant-calorie-summary > div strong { color: var(--ink); font-size: 13px; }
 .assistant-macro-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0 21px; }
@@ -628,10 +628,10 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 .food-result-heading { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
 .food-result-icon { width: 46px; height: 46px; display: grid; place-items: center; background: var(--green-soft); color: var(--green); }
 .food-result-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.food-result-heading h3 { margin: 0 0 4px; color: var(--ink); font: 600 17px/1.3 "DM Sans", sans-serif; }
+.food-result-heading h3 { margin: 0 0 4px; color: var(--ink); font: 600 17px/1.3 "Inter", sans-serif; }
 .food-result-heading span { color: var(--muted); font-size: 13px; }
 .result-calories { display: flex; align-items: baseline; gap: 7px; margin: 24px 0 17px; color: var(--ink); }
-.result-calories strong { font: 600 34px/1.15 "DM Sans", sans-serif; letter-spacing: -.04em; }
+.result-calories strong { font: 600 34px/1.15 "Inter", sans-serif; letter-spacing: -.04em; }
 .result-calories span { color: var(--muted); font-size: 14px; }
 .macro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .macro-item { display: grid; grid-template-columns: 9px auto auto; align-items: center; column-gap: 7px; row-gap: 5px; color: var(--muted); font-size: 12px; }
@@ -667,7 +667,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 .dialog-close { position: absolute; top: 12px; right: 12px; }
 .name-dialog-mark { width: 40px; height: 40px; display: grid; place-items: center; margin-bottom: 18px; background: var(--green-soft); color: var(--green); }
 .name-dialog-mark svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.name-dialog h2 { margin: 0; color: var(--ink); font: 500 25px/1.25 "Lora", Georgia, serif; }
+.name-dialog h2 { margin: 0; color: var(--ink); font: 500 25px/1.25 "Inter", sans-serif; }
 .name-dialog-copy,
 .edit-dialog-copy { margin: 9px 0 19px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .name-input-label { display: block; margin-bottom: 7px; color: var(--ink); font-size: 13px; font-weight: 600; }
@@ -683,7 +683,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 .edit-macros input { width: 100%; min-height: 42px; padding: 0 10px; border: 1px solid var(--border); border-radius: 5px; background: var(--surface); color: var(--ink); font-size: 14px; }
 .edit-macros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; margin-top: 5px; }
 .edit-entry-form .name-dialog-actions { margin-top: 12px; }
-.detail-title { margin: 0; color: var(--ink); font: 500 25px/1.25 "Lora", Georgia, serif; }
+.detail-title { margin: 0; color: var(--ink); font: 500 25px/1.25 "Inter", sans-serif; }
 .detail-date { margin: 7px 0 15px; color: var(--muted); font-size: 13px; line-height: 1.5; }
 .detail-image,
 .detail-image-placeholder { width: 100%; height: 230px; margin: 12px 0 18px; background: var(--surface-soft); object-fit: cover; }
@@ -1147,7 +1147,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
   height: 40px;
   background: #ffcf95;
   color: #383d6d;
-  font-family: "Lora", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-size: 16px;
 }
 
@@ -1302,7 +1302,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 
 .sidebar > .brand {
   margin-left: 8px;
-  font-family: "Lora", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-size: 23px;
   letter-spacing: -.03em;
 }
@@ -1366,7 +1366,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 .panel-heading h2,
 .insight-top h2,
 .account-logout-panel h2 {
-  font-family: "Lora", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-weight: 600;
   letter-spacing: -.02em;
 }
@@ -1407,7 +1407,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 
 .stat-value {
   margin-top: 4px;
-  font-family: "Lora", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-size: 26px;
   font-weight: 600;
 }
@@ -1442,7 +1442,7 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
 }
 
 .life-score-ring strong {
-  font-family: "Lora", Georgia, serif;
+  font-family: "Inter", sans-serif;
   font-size: 20px;
   line-height: 1;
 }
@@ -1699,21 +1699,21 @@ html.mobile-camera-enabled #dashboard-view > .welcome-row > #dashboard-scan-butt
   --fat: #f43f5e;
   --danger: #e11d48;
   --nav-width: 236px;
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 html,
 body {
   background: var(--page);
   color: var(--ink);
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 button,
 input,
 select,
 textarea {
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 button:focus-visible,
@@ -1738,7 +1738,7 @@ textarea:focus-visible {
   min-height: 44px;
   margin: 0 8px 24px;
   color: var(--ink);
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 16px;
   letter-spacing: -.01em;
 }
@@ -1832,7 +1832,7 @@ textarea:focus-visible {
   border-radius: 999px;
   background: #fff;
   color: var(--muted);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Inter", sans-serif;
   font-size: 10.5px;
 }
 
@@ -1864,7 +1864,7 @@ textarea:focus-visible {
   height: 32px;
   background: linear-gradient(135deg, #34d399, #0f766e);
   color: #fff;
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 12px;
 }
 
@@ -1916,7 +1916,7 @@ textarea:focus-visible {
 .insight-top h2,
 .detail-title,
 .name-dialog h2 {
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   letter-spacing: -.015em;
 }
 
@@ -2061,14 +2061,14 @@ textarea:focus-visible {
 
 .dashboard-goal-panel .target-heading h2 {
   color: var(--ink);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Inter", sans-serif;
   font-size: 31px;
   font-weight: 500;
 }
 
 .dashboard-goal-panel .target-heading h2 small {
   color: var(--muted);
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   font-weight: 400;
 }
 
@@ -2107,7 +2107,7 @@ textarea:focus-visible {
 
 .dashboard-goal-panel .target-foot strong {
   color: #047857;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Inter", sans-serif;
   font-size: 12px;
   font-weight: 500;
 }
@@ -2145,14 +2145,14 @@ textarea:focus-visible {
 .stat-value {
   margin: 0;
   color: var(--ink);
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Inter", sans-serif;
   font-size: 15px;
   font-weight: 500;
 }
 
 .stat-value small {
   color: var(--muted);
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 11.5px;
 }
 
@@ -2253,7 +2253,7 @@ textarea:focus-visible {
 
 .scan-calories,
 .food-entry-calories {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Inter", sans-serif;
   font-size: 12px;
   color: #3f3f46;
 }
@@ -2298,7 +2298,7 @@ textarea:focus-visible {
 .meal-group-heading h3,
 .food-entry-info h4,
 .daily-stat-card > strong {
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 .daily-stat-dot,
@@ -2311,7 +2311,7 @@ textarea:focus-visible {
 }
 
 .auth-card h1 {
-  font-family: "Outfit", sans-serif;
+  font-family: "Inter", sans-serif;
   font-weight: 600;
 }
 
@@ -2750,7 +2750,7 @@ textarea:focus-visible {
 
 .auth-card .brand-name {
   color: #20392e;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 23px;
   font-weight: 700;
   letter-spacing: -.04em;
@@ -2759,7 +2759,7 @@ textarea:focus-visible {
 .auth-eyebrow {
   margin: 0 0 12px;
   color: #526d45;
-  font: 600 11px/1.5 "DM Sans", sans-serif;
+  font: 600 11px/1.5 "Inter", sans-serif;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
@@ -2768,7 +2768,7 @@ textarea:focus-visible {
   max-width: 490px;
   margin: 0;
   color: #20392e;
-  font: 500 clamp(48px, 5.6vw, 68px)/1.04 "Lora", Georgia, serif;
+  font: 500 clamp(48px, 5.6vw, 68px)/1.04 "Inter", sans-serif;
   letter-spacing: -.05em;
 }
 
@@ -2781,13 +2781,13 @@ textarea:focus-visible {
   max-width: 430px;
   margin: 18px 0 30px;
   color: #56665b;
-  font: 400 15px/1.75 "DM Sans", sans-serif;
+  font: 400 15px/1.75 "Inter", sans-serif;
 }
 
 .auth-action-label {
   margin: 0 0 11px;
   color: #526d45;
-  font: 600 10px/1.5 "DM Sans", sans-serif;
+  font: 600 10px/1.5 "Inter", sans-serif;
   letter-spacing: .13em;
   text-transform: uppercase;
 }
@@ -2802,7 +2802,7 @@ textarea:focus-visible {
   border-radius: 10px;
   background: #20392e;
   color: #fff;
-  font: 600 15px/1 "DM Sans", sans-serif;
+  font: 600 15px/1 "Inter", sans-serif;
   box-shadow: 0 8px 20px rgba(32, 57, 46, .14);
 }
 
@@ -2849,7 +2849,7 @@ textarea:focus-visible {
   max-width: 400px;
   margin: 12px 0 0;
   color: #56665b;
-  font: 400 12px/1.65 "DM Sans", sans-serif;
+  font: 400 12px/1.65 "Inter", sans-serif;
 }
 
 .auth-guidance::before {
@@ -2866,7 +2866,7 @@ textarea:focus-visible {
   min-height: 20px;
   margin: 8px 0 0;
   color: #526d45;
-  font: 500 12px/1.55 "DM Sans", sans-serif;
+  font: 500 12px/1.55 "Inter", sans-serif;
 }
 
 .auth-message.error {
@@ -2881,13 +2881,13 @@ textarea:focus-visible {
 
 .auth-footer-note strong {
   color: #20392e;
-  font: 500 15px/1.5 "Lora", Georgia, serif;
+  font: 500 15px/1.5 "Inter", sans-serif;
 }
 
 .auth-footer-note p {
   margin: 3px 0 0;
   color: #647166;
-  font: 400 12px/1.5 "DM Sans", sans-serif;
+  font: 400 12px/1.5 "Inter", sans-serif;
 }
 
 .auth-art {
@@ -2919,7 +2919,7 @@ textarea:focus-visible {
   z-index: 1;
   margin: 0;
   color: #20392e;
-  font: 600 10px/1.5 "DM Sans", sans-serif;
+  font: 600 10px/1.5 "Inter", sans-serif;
   letter-spacing: .13em;
   text-transform: uppercase;
 }
@@ -2958,7 +2958,7 @@ textarea:focus-visible {
 
 .auth-summary-label {
   color: #526d45;
-  font: 600 10px/1.4 "DM Sans", sans-serif;
+  font: 600 10px/1.4 "Inter", sans-serif;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
@@ -2966,7 +2966,7 @@ textarea:focus-visible {
 .auth-summary-title {
   margin-top: 4px !important;
   color: #20392e;
-  font: 500 19px/1.3 "Lora", Georgia, serif;
+  font: 500 19px/1.3 "Inter", sans-serif;
   letter-spacing: -.02em;
 }
 
@@ -2981,7 +2981,7 @@ textarea:focus-visible {
   border-radius: 50%;
   background: conic-gradient(#748e57 0deg 245deg, #e1e4dc 245deg 360deg);
   color: #20392e;
-  font: 600 10px/1 "DM Sans", sans-serif;
+  font: 600 10px/1 "Inter", sans-serif;
 }
 
 .auth-summary-progress-ring::before {
@@ -2996,7 +2996,7 @@ textarea:focus-visible {
 .auth-summary-value {
   margin-top: 14px !important;
   color: #20392e;
-  font: 400 12px/1.3 "DM Sans", sans-serif;
+  font: 400 12px/1.3 "Inter", sans-serif;
   letter-spacing: -.03em;
 }
 
@@ -3008,7 +3008,7 @@ textarea:focus-visible {
 
 .auth-summary-value span {
   color: #647166;
-  font: 400 11px/1 "DM Sans", sans-serif;
+  font: 400 11px/1 "Inter", sans-serif;
   letter-spacing: 0;
 }
 
@@ -3036,7 +3036,7 @@ textarea:focus-visible {
   gap: 12px;
   margin-top: 8px;
   color: #647166;
-  font: 400 10px/1.4 "DM Sans", sans-serif;
+  font: 400 10px/1.4 "Inter", sans-serif;
 }
 
 .auth-summary-bottom span:first-child {
@@ -3052,7 +3052,7 @@ textarea:focus-visible {
   z-index: 1;
   margin: 0;
   color: #20392e;
-  font: 500 14px/1.4 "Lora", Georgia, serif;
+  font: 500 14px/1.4 "Inter", sans-serif;
 }
 
 .auth-art-caption span {
@@ -3463,7 +3463,7 @@ textarea:focus-visible {
     display: inline !important;
     max-width: none;
     overflow: visible;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Inter", sans-serif;
     font-size: 14px;
     font-weight: 600;
     line-height: 1;

@@ -13,8 +13,8 @@
   --color-peach: #efb58b;
   --color-line: #dedfd5;
   --color-danger: #a65d52;
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "DM Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
@@ -2827,7 +2827,7 @@ body {
   }
 
   .auth-screen .mobile-auth-brand span {
-    font: 700 27px/1 "DM Sans", sans-serif;
+    font: 700 27px/1 "Inter", sans-serif;
     letter-spacing: -.055em;
   }
 
@@ -2890,7 +2890,7 @@ body {
     display: block;
     margin: 0 0 12px;
     color: #667269;
-    font: 600 11px/1.4 "DM Sans", sans-serif;
+    font: 600 11px/1.4 "Inter", sans-serif;
     letter-spacing: .16em;
   }
 
@@ -2898,7 +2898,7 @@ body {
     max-width: 100%;
     margin: 0;
     color: #183b2d;
-    font-family: "Cormorant Garamond", "Lora", Georgia, serif;
+    font-family: "Inter", sans-serif;
     font-size: clamp(44px, 12vw, 56px);
     font-weight: 500;
     line-height: .98;
@@ -2924,7 +2924,7 @@ body {
     max-width: 390px;
     margin: 18px 0 24px;
     color: #667269;
-    font: 400 16px/1.55 "DM Sans", sans-serif;
+    font: 400 16px/1.55 "Inter", sans-serif;
   }
 
   .auth-screen .auth-button.button-primary {
@@ -2974,7 +2974,7 @@ body {
     display: block;
     margin: 12px 0 0;
     color: #667269;
-    font: 400 12px/1.5 "DM Sans", sans-serif;
+    font: 400 12px/1.5 "Inter", sans-serif;
     text-align: center;
   }
 
@@ -3000,7 +3000,7 @@ body {
     gap: 7px;
     margin: 18px 18px 0;
     color: #667269;
-    font: 500 14px/1.4 "DM Sans", sans-serif;
+    font: 500 14px/1.4 "Inter", sans-serif;
     text-align: center;
   }
 
