@@ -74,6 +74,7 @@ const dom = {
   nutritionistClear: document.querySelector("#nutritionist-clear"),
   nutritionistStatus: document.querySelector("#nutritionist-status"),
   nutritionistError: document.querySelector("#nutritionist-error"),
+  nutritionistContext: document.querySelector("#nutritionist-context"),
   nutritionistDate: document.querySelector("#nutritionist-date"),
   nutritionistCalories: document.querySelector("#nutritionist-calories"),
   nutritionistTarget: document.querySelector("#nutritionist-target"),
@@ -354,10 +355,6 @@ function bindEvents() {
       if (nutritionistBusy) return;
       dom.nutritionistInput.value = button.dataset.assistantQuestion;
       dom.nutritionistForm.requestSubmit();
-    });
-    document.querySelector("[data-open-ai-chat]").addEventListener("click", () => {
-      dom.nutritionistInput.scrollIntoView({ behavior: "smooth", block: "center" });
-      dom.nutritionistInput.focus({ preventScroll: true });
     });
   });
   dom.nameForm.addEventListener("submit", savePromptedName);
@@ -2224,6 +2221,10 @@ function renderNutritionistSummary() {
     item.append(name, value);
     dom.nutritionistFoodList.append(item);
   });
+  const remainingText = remaining >= 0
+    ? `${formatNumber(remaining)} kcal remaining`
+    : `${formatNumber(Math.abs(remaining))} kcal over goal`;
+  dom.nutritionistContext.textContent = `Today · ${formatNumber(calories)} kcal logged · ${remainingText}`;
 }
 
 function resetNutritionistChat() {

@@ -407,31 +407,21 @@
       </section>
 
       <section id="nutritionist-view" class="view-section nutritionist-view" hidden>
-        <div class="welcome-row nutritionist-welcome">
-          <div><p class="eyebrow">Personal daily guidance</p><h1>A little guidance goes a long way.</h1><p class="welcome-subtitle">Practical, thoughtful support shaped around your own food log.</p></div>
-        </div>
-        <div class="nutritionist-feature-grid">
-          <article class="nutritionist-guide-card">
-            <img src="/food/04_pancakes.png" alt="Pancakes with berries and maple syrup" loading="lazy" decoding="async">
-            <div class="nutritionist-guide-copy"><p class="eyebrow">A supportive place to start</p><h2>Your AI nutrition guide</h2><p>Get general nutrition ideas grounded in your saved meals. No judgment, no perfect days required.</p><button class="button button-primary" type="button" data-open-ai-chat>Talk with your guide <span aria-hidden="true">→</span></button></div>
-          </article>
-          <section class="panel nutritionist-focus-card">
-            <p class="eyebrow">Your focus areas</p>
-            <h2>What would feel helpful?</h2>
-            <div class="nutritionist-focus-options">
-              <button type="button" data-assistant-question="Help me think about a balanced meal for today.">Build a balanced plate</button>
-              <button type="button" data-assistant-question="Can you suggest a satisfying snack based on my saved food scans?">Find a satisfying snack</button>
-              <button type="button" data-assistant-question="How can I add more protein to my meals in a practical way?">Add more protein</button>
-            </div>
-            <p class="nutritionist-focus-note">Nutrition information is general and not a substitute for personalized medical advice.</p>
-          </section>
-        </div>
         <div class="nutritionist-layout">
-          <section class="panel nutritionist-chat-panel">
-            <div class="panel-heading nutritionist-chat-heading">
-              <div><p class="eyebrow">Your food, your context</p><h2>Nutrition chat</h2></div>
+          <section class="nutritionist-chat-panel" aria-labelledby="nutritionist-heading">
+            <header class="nutritionist-chat-heading">
+              <div class="nutritionist-chat-title">
+                <span class="nutritionist-chat-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 3.5c4.7 0 8.5 3.8 8.5 8.5S16.7 20.5 12 20.5 3.5 16.7 3.5 12 7.3 3.5 12 3.5Z"/><path d="M8.5 13.5c1.8 1.4 5.2 1.4 7 0M9 10h.01M15 10h.01"/></svg>
+                </span>
+                <div>
+                  <p class="eyebrow">AI nutrition guide</p>
+                  <h1 id="nutritionist-heading">Nutritionist chat</h1>
+                  <p id="nutritionist-context" class="nutritionist-context">Today · 0 kcal logged · 0 kcal remaining</p>
+                </div>
+              </div>
               <button id="nutritionist-clear" class="text-button" type="button">New chat</button>
-            </div>
+            </header>
             <div id="nutritionist-messages" class="nutritionist-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
             <p id="nutritionist-error" class="inline-error" role="alert" hidden></p>
             <p id="nutritionist-status" class="assistant-status" role="status"></p>
@@ -443,10 +433,12 @@
             </div>
             <form id="nutritionist-form" class="nutritionist-form">
               <label class="visually-hidden" for="nutritionist-input">Ask the AI Nutritionist Assistant</label>
-              <textarea id="nutritionist-input" rows="2" maxlength="500" placeholder="Ask about your food or what to eat next…" required></textarea>
-              <button id="nutritionist-send" class="button button-primary" type="submit">Ask <span aria-hidden="true">→</span></button>
+              <textarea id="nutritionist-input" rows="1" maxlength="500" placeholder="Ask about your food or what to eat next…" required></textarea>
+              <button id="nutritionist-send" class="nutritionist-send" type="submit" aria-label="Send message">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-4.5 14-3.2-5.2L5 12Z"/><path d="m11.3 13.8 3.2-3.3"/></svg>
+              </button>
             </form>
-            <p class="nutritionist-disclaimer">General nutrition information only—not medical advice or a diagnosis. Calorise scan values are estimates and may not be exact.</p>
+            <p class="nutritionist-disclaimer">General nutrition information only—not medical advice or a diagnosis. Scan values are estimates.</p>
           </section>
 
           <aside class="panel nutritionist-summary-panel" aria-label="Today's saved nutrition">
@@ -467,7 +459,6 @@
             <ul id="nutritionist-food-list" class="assistant-food-list"></ul>
           </aside>
         </div>
-        <footer class="app-footer">Guidance uses your saved Puter scans and calorie goal. Nutrition values are estimates. &nbsp;·&nbsp; <a href="https://developer.puter.com" target="_blank" rel="noreferrer">Powered by Puter</a></footer>
       </section>
 
       <section id="account-view" class="view-section account-view" hidden>
